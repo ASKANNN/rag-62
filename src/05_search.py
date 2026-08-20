@@ -42,3 +42,11 @@ if __name__ == "__main__":
     )
 
     print_results(query, semantic_search(query))
+
+
+    # "How do I split a big app into smaller independent services?" →  Microservices
+    # "How can I make sure a webpage still works when it's translated for screen readers?" → HTML Semantics
+    # "How do multiple servers share incoming traffic evenly?" → Load Balancing
+    # "What lets a client ask for only the exact fields it needs from an API?" → GraphQL
+    # "How do I safely run automated tests before deploying new code?" → CI/CD Pipelines или Unit Testing with pytest
+    # "How does a computer program learn patterns from data?" → Neural Networks
